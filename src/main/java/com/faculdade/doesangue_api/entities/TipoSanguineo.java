@@ -22,25 +22,25 @@ public class TipoSanguineo {
     @Column(name = "ID_TIPO")
     private Long idTipoSanguineo;
 
-    @Column(name = "TPO_ABO")
-    private String tipoSanguineo;
+    @Column(name = "TIPO_ABO", length = 2, nullable = false)
+    private String tipoAbo;
 
-    @Column(name = "FATOR_RH")
+    @Column(name = "FATOR_RH", length = 1, nullable = false)
     private String fatorRh;
 
-    @Column(name = "DESCRICAO_COMPLETA")
+    @Column(name = "DESCRICAO_COMPLETA", length = 5, nullable = false, unique = true)
     private String descricaoCompleta;
 
-    @Column(name = "PODE_DOAR_PARA")
+    @Column(name = "PODE_DOAR_PARA", length = 100)
     private String podeDoarPara;
 
-    @Column(name = "PODE_RECEBER_DE")
-    private String podeReceberDE;
+    @Column(name = "PODE_RECEBER_DE", length = 100)
+    private String podeReceberDe;
 
-    @Column(name = "PREVALENCIA_PERCENTUAL")
-    private DecimalFormat prevalenciaPercentual;
+    @Column(name = "PREVALENCIA_PERCENTUAL", precision = 5, scale = 2)
+    private BigDecimal prevalenciaPercentual;
 
-    @Column(name = "Ativo")
+    @Column(name = "ATIVO")
     private Boolean ativo;
 
     @Column(name = "CREATED_AT")
